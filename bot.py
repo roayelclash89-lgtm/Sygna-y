@@ -5,7 +5,15 @@ import sys
 import urllib.request
 
 # Twoje ustawienia
-SPOLKI = {"PKN.WA": "Orlen", "PKO.WA": "PKO BP", "KGH.WA": "KGHM"}
+SPOLKI = {
+    "ALR.WA": "Alior", "ALE.WA": "Allegro", "BDX.WA": "Budimex",
+    "CDR.WA": "CD Projekt", "DNP.WA": "Dino", "EBP.WA": "Erste PL",
+    "KTY.WA": "Kety", "KGH.WA": "KGHM", "KRU.WA": "Kruk",
+    "LPP.WA": "LPP", "MBK.WA": "mBank", "MDV.WA": "Modivo",
+    "PEO.WA": "Pekao", "PCO.WA": "Pepco", "PGE.WA": "PGE",
+    "PKN.WA": "Orlen", "PKO.WA": "PKO BP", "PZU.WA": "PZU",
+    "TPE.WA": "Tauron", "ZAB.WA": "Zabka",
+}
 KROTKA = 10   # średnia z ilu sesji (szybka)
 DLUGA = 30    # średnia z ilu sesji (wolna)
 
